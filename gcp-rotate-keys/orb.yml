@@ -5,7 +5,7 @@ description: >
   corresponding values in AWS SSM Parameter Store.
 
 display:
-  source_url: https://github.com/ovotech/circleci-orbs/tree/master/gcp-rotate-keys
+  source_url: https://github.com/chptech/circleci-orbs/tree/master/gcp-rotate-keys
 
 executors:
   default:

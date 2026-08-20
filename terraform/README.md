@@ -24,7 +24,7 @@ The executor named `default` is the same as `terraform-0_11`
 
 This executor uses terraform 0.11.14 by default. However `tfswitch` is
 installed to allow you to adjust at runtime.
-See [Specifying a terraform version](https://github.com/ovotech/circleci-orbs/tree/master/terraform#specifying-a-terraform-version)
+See [Specifying a terraform version](https://github.com/chptech/circleci-orbs/tree/master/terraform#specifying-a-terraform-version)
 to change this.
 
 It also contains:
@@ -44,14 +44,14 @@ If the AIVEN_PROVIDER environment variable is set, also has:
 
 This executor uses terraform 0.12.29 by default. However `tfswitch` is
 installed to allow you to adjust at runtime.
-See [Specifying a terraform version](https://github.com/ovotech/circleci-orbs/tree/master/terraform#specifying-a-terraform-version)
+See [Specifying a terraform version](https://github.com/chptech/circleci-orbs/tree/master/terraform#specifying-a-terraform-version)
 to change this.
 
 It also contains:
 - Aiven's terraform-provider-aiven
 - google-cloud-sdk
 - Helm 2 available as `helm2` and `helm`
-- Helm 3+ available as `helm3` See [Using Helm 3](https://github.com/ovotech/circleci-orbs/tree/master/terraform#Using-Helm-3)
+- Helm 3+ available as `helm3` See [Using Helm 3](https://github.com/chptech/circleci-orbs/tree/master/terraform#Using-Helm-3)
 - aws-cli
 - ovo's kafka user provider
 - ovo's aiven-kafka-users provider
@@ -63,14 +63,14 @@ It also contains:
 A much much slimmer image. Carries one version of each provider/tool.
 This executor uses terraform 0.12.29 by default. However `tfswitch` is
 installed to allow you to adjust at runtime.
-See [Specifying a terraform version](https://github.com/ovotech/circleci-orbs/tree/master/terraform#specifying-a-terraform-version)
+See [Specifying a terraform version](https://github.com/chptech/circleci-orbs/tree/master/terraform#specifying-a-terraform-version)
 to change this.
 
 It also contains:
 - Aiven's terraform-provider-aiven
 - google-cloud-sdk
 - Helm 2 available as `helm2` and `helm`
-- Helm 3+ available as `helm3` See [Using Helm 3](https://github.com/ovotech/circleci-orbs/tree/master/terraform#Using-Helm-3)
+- Helm 3+ available as `helm3` See [Using Helm 3](https://github.com/chptech/circleci-orbs/tree/master/terraform#Using-Helm-3)
 - aws-cli
 - ovo's kafka user provider
 - ovo's aiven-kafka-users provider
@@ -81,14 +81,14 @@ It also contains:
 
 This executor uses terraform 0.13.0 by default. However `tfswitch` is
 installed to allow you to adjust at runtime.
-See [Specifying a terraform version](https://github.com/ovotech/circleci-orbs/tree/master/terraform#specifying-a-terraform-version)
+See [Specifying a terraform version](https://github.com/chptech/circleci-orbs/tree/master/terraform#specifying-a-terraform-version)
 to change this.
 
 It also contains:
 - Aiven's terraform-provider-aiven
 - google-cloud-sdk
 - Helm 2 available as `helm2` and `helm`
-- Helm 3+ available as `helm3` See [Using Helm 3](https://github.com/ovotech/circleci-orbs/tree/master/terraform#Using-Helm-3)
+- Helm 3+ available as `helm3` See [Using Helm 3](https://github.com/chptech/circleci-orbs/tree/master/terraform#Using-Helm-3)
 - aws-cli
 - stable "ovo" provider with ovo_kafka_user resource (`source = "terraform.ovotech.org.uk/pe/ovo"`)
 - ovo's aiven-kafka-users provider

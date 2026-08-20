@@ -112,5 +112,5 @@ workflows:
 | `git_email` | string | Email to use for commits to the manifest | "" |
 | `git_email` | string | Name to use for commits to the manifest | "CircleCI Gitops Orb" |
 | `argocd_url` | string | URL for ArgoCD. If provided (with `argocd_token`). Will poll ArgoCD and wait until its in sync. |  |
-| `argocd_token` | string | API Token for ArgoCD. See https://github.com/ovotech/circleci-orbs/tree/master/argocdfor details. Required only if you want CircleCI to wait for ArgoCD to be in sync. |  |
+| `argocd_token` | string | API Token for ArgoCD. See https://github.com/chptech/circleci-orbs/tree/master/argocdfor details. Required only if you want CircleCI to wait for ArgoCD to be in sync. |  |
 | `yq_version` | string | Version of `yq` used to update the helm chart | "v4.6.2" |
