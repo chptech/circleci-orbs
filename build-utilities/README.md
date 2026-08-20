@@ -9,7 +9,7 @@ The commands can be used to target the creation of multi arch images which can t
 These are the defined commands in this `orb`
 ### <u>clone</u>
 
-All scripts are stored in an internal `ovotech` [repo](https://github.com/ovotech/ohs-build-scripts) called `ohs-build-scripts`. This command can be used to clone that repo inside of your `circleci` pipeline to have them available to you.
+All scripts are stored in an internal `chptech` [repo](https://github.com/chptech/ohs-build-scripts) called `ohs-build-scripts`. This command can be used to clone that repo inside of your `circleci` pipeline to have them available to you.
 
 Parameters for this step:
 
@@ -64,7 +64,7 @@ Parameters for this step:
 
 ## Example configuration that use that `orb`
 
-The [Customer signup](https://github.com/ovotech/homeservices-customer-signup/blob/main/.circleci/config.yml) API `config.yml` file is one example of that orb being used. 
+The [Customer signup](https://github.com/chptech/homeservices-customer-signup/blob/main/.circleci/config.yml) API `config.yml` file is one example of that orb being used. 
 
 It shows how a multi arch image is created for `arm64` and `amd64` based processors and to use the steps described here.
 
